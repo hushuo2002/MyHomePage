@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pawbie — Soren Hu</title>
+  <meta name="description" content="Pawbie 端侧多模态 AI 陪伴机器人项目详情与胡朔的项目贡献。">
+  <link rel="stylesheet" href="../public/pawbie-detail.css?v=20260805-3">
+  <link rel="stylesheet" href="../public/pawbie-size-fix.css?v=20260805-3">
+</head>
+<body>
+  <header class="page-nav">
+    <a href="../index.html#projects" aria-label="返回项目列表">← PROJECTS</a>
+    <span>SOREN HU · SELECTED WORK</span>
+  </header>
+
+  <main>
+    <section class="pawbie-intro" id="pawbie-intro">
+      <p class="eyebrow">ON-DEVICE MULTIMODAL AI · COMPANION ROBOT</p>
+      <div class="story-grid">
+        <article class="story story-left">
+          <span>01 / CHARACTER</span>
+          <p>Pawbie是一个来自外星的小精灵，当它第一眼看到你时，就认定你是它唯一的朋友。它保有对世界的热情和童真，像可爱的小孩一样与你交流，同时它也尽职尽责地帮你守护所有的秘密，所见所闻也只与你分享。不论你身在何处，Pawbie总是给你最好的陪伴。</p>
+        </article>
+
+        <figure class="hero-visual">
+          <img src="../public/pawbie-overview.png" alt="Pawbie 的双麦克风、端侧 AI 模型及视觉摄像头结构示意">
+          <figcaption>
+            <h1>Pawbie</h1>
+            <p>Your little friend from another planet.</p>
+          </figcaption>
+        </figure>
+
+        <article class="story story-right">
+          <span>02 / PRODUCT</span>
+          <p>这是一个面向欧美市场、搭载端侧多模态大模型的小机器人。端侧不上云的技术让它严格将所有数据储存在本地，保证用户隐私安全；无需联网即可使用的大模型，也覆盖了随时想与它交流的场景。它具有完善的语言系统，也搭载了多维传感器及陀螺仪：鼻子是摄像头，可以根据场景做出不同反应，也会通过人脸识别认主，只忠于自己的主人；眼睛是可以播放表情的电子屏；陀螺仪及三轴电机让它可以感知自身状态并做出动作，在智能聊天的同时，通过表情和动作传达情绪，提供高价值陪伴。</p>
+        </article>
+      </div>
+      <button class="contribution-trigger" id="contribution-trigger" type="button" aria-controls="contribution" aria-expanded="false">
+        <span>点击查看我的贡献</span><b>↓</b>
+      </button>
+    </section>
+
+    <section class="contribution" id="contribution" aria-labelledby="contribution-title">
+      <div class="contribution-heading">
+        <p>MY ROLE · AI PRODUCT MANAGER</p>
+        <h2 id="contribution-title">从语料设计到<br><i>模型评测。</i></h2>
+      </div>
+      <div class="contribution-gallery">
+        <figure><img src="../public/pawbie-contribution-01.jpg" alt="戴黄色帽子的 Pawbie 实体机器人"></figure>
+        <figure><img src="../public/pawbie-contribution-02.jpg" alt="戴黑色帽子的 Pawbie 实体机器人"></figure>
+      </div>
+      <div class="responsibilities">
+        <span class="responsibility-label">负责</span>
+        <article><b>01</b><div><h3>语料库创建</h3><p>完成场景划分，收集不同场景下可能输入的图片和文字（麦克风采集语音转文字），并根据不同场景编写模型输出的文字、情绪与动作。</p></div></article>
+        <article><b>02</b><div><h3>模型评测</h3><p>根据返回的训练结果进行模型评测，设置情绪、动作、语言及语言风格、安全性等多维评测指标，开展多轮评测，将模型输出满意度从约 30% 提升至约 75%。</p></div></article>
+      </div>
+    </section>
+  </main>
+  <script src="../public/pawbie-detail.js?v=20260805-2"></script>
+</body>
+</html>

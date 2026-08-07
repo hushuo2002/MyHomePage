@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="北邮卓工学院数智线上系统项目海报">
+  <title>北邮卓工学院数智线上系统 · Soren Hu</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: #eaf3ff;
+      color: #0b438f;
+      font-family: Inter, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .back {
+      position: fixed;
+      z-index: 2;
+      top: 18px;
+      left: 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border: 1px solid rgba(11, 67, 143, .18);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .9);
+      color: #0b438f;
+      box-shadow: 0 8px 30px rgba(24, 81, 153, .14);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-decoration: none;
+      backdrop-filter: blur(12px);
+    }
+    .back:hover { background: #fff; transform: translateY(-1px); }
+    main {
+      width: min(100%, 1119px);
+      margin: 0 auto;
+      padding: 24px 24px 48px;
+    }
+    .poster {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+      background: #fff;
+      box-shadow: 0 24px 70px rgba(11, 67, 143, .18);
+    }
+    @media (max-width: 640px) {
+      main { padding: 72px 0 0; }
+      .poster { border-radius: 0; box-shadow: none; }
+      .back { top: 12px; left: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="../index.html#projects" aria-label="返回项目列表">← PROJECTS</a>
+  <main>
+    <img class="poster" src="../public/bupt-digital-detail.png" alt="北邮卓工学院一体化产教融合智慧平台项目海报">
+  </main>
+</body>
+</html>

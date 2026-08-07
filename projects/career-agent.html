@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="岗位预测与学习路径规划 Agent 项目海报">
+  <title>岗位及学习路径推荐 Agent · Soren Hu</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: #eaf1ff;
+      color: #0c4abb;
+      font-family: Inter, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .back {
+      position: fixed;
+      z-index: 3;
+      top: 22px;
+      left: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 20px;
+      border: 2px solid #fff;
+      border-radius: 999px;
+      background: #1559df;
+      color: #fff;
+      box-shadow: 0 10px 34px rgba(21, 89, 223, .34);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .back::before { content: "←"; font-size: 20px; line-height: 1; }
+    .back:hover { background: #0d46bc; transform: translateY(-2px); }
+    .back:focus-visible { outline: 4px solid rgba(21, 89, 223, .28); outline-offset: 3px; }
+    main {
+      width: min(100%, 1120px);
+      margin: 0 auto;
+      padding: 24px 24px 48px;
+    }
+    .poster {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+      border-radius: 3px;
+      box-shadow: 0 24px 70px rgba(25, 75, 175, .18);
+    }
+    @media (max-width: 640px) {
+      main { padding: 82px 0 0; }
+      .poster { border-radius: 0; box-shadow: none; }
+      .back { top: 14px; left: 14px; min-height: 44px; padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="../index.html#projects" aria-label="返回项目列表">返回项目列表</a>
+  <main>
+    <img class="poster" src="../public/career-agent-detail.png" alt="学生端岗位预测与学习路径规划 Agent 项目海报">
+  </main>
+</body>
+</html>
