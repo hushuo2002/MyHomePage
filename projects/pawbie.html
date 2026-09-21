@@ -7,6 +7,35 @@
   <meta name="description" content="Pawbie 端侧多模态 AI 陪伴机器人项目详情与胡朔的项目贡献。">
   <link rel="stylesheet" href="../public/pawbie-detail.css?v=20260805-3">
   <link rel="stylesheet" href="../public/pawbie-size-fix.css?v=20260805-3">
+  <style>
+    /* 新增：底部两张图上下排列，宽度适应屏幕 */
+    .pawbie-ppt-gallery {
+      width: min(100%, 1055px);
+      margin: 48px auto 0;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .pawbie-ppt-gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+      box-shadow: 0 24px 70px rgba(16, 97, 119, .17);
+      background: #fff;
+    }
+    @media (max-width: 640px) {
+      .pawbie-ppt-gallery {
+        padding: 0;
+        gap: 0;
+      }
+      .pawbie-ppt-gallery img {
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="page-nav">
@@ -55,6 +84,12 @@
         <article><b>01</b><div><h3>语料库创建</h3><p>完成场景划分，收集不同场景下可能输入的图片和文字（麦克风采集语音转文字），并根据不同场景编写模型输出的文字、情绪与动作。</p></div></article>
         <article><b>02</b><div><h3>模型评测</h3><p>根据返回的训练结果进行模型评测，设置情绪、动作、语言及语言风格、安全性等多维评测指标，开展多轮评测，将模型输出满意度从约 30% 提升至约 75%。</p></div></article>
       </div>
+    </section>
+
+    <!-- 新增：底部两张 PPT 图片 -->
+    <section class="pawbie-ppt-gallery" aria-label="Pawbie PPT 展示">
+      <img src="../public/Pawbie_ppt_1.png" alt="Pawbie PPT 第 1 页" loading="lazy">
+      <img src="../public/Pawbie_ppt_2.png" alt="Pawbie PPT 第 2 页" loading="lazy">
     </section>
   </main>
   <script src="../public/pawbie-detail.js?v=20260805-2"></script>
